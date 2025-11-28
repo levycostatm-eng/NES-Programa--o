@@ -1,0 +1,33 @@
+class Calculadora:
+    """Classe simples de calculadora com operações básicas."""
+
+    def somar(self, a, b):
+        return a + b
+
+    def subtrair(self, a, b):
+        return a - b
+
+    def multiplicar(self, a, b):
+        return a * b
+
+    def dividir(self, a, b):
+        if b == 0:
+            return "Erro: divisão por zero!"
+        return a / b
+from calculadora import Calculadora
+
+def main():
+    calc = Calculadora()
+    from calculadora import Calculadora
+
+def main():
+    calc = Calculadora()
+
+    print("Soma (10 + 5):", calc.somar(10, 5))
+    print("Subtração (10 - 5):", calc.subtrair(10, 5))
+    print("Multiplicação (10 * 5):", calc.multiplicar(10, 5))
+    print("Divisão (10 / 5):", calc.dividir(10, 5))
+    print("Divisão por zero (10 / 0):", calc.dividir(10, 0))
+
+if __name__ == "__main__":
+    main()
